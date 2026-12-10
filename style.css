@@ -1257,9 +1257,11 @@ transition: left 0.4s;
 
 
 .locked-title {
-    font-size: 24px;
-    letter-spacing: 6px;
-    color: #777;
+    font-size: 34px;
+    letter-spacing: 4px;
+    color: #c03f3f;
+
+    font-weight: 900;
 
 }
 
@@ -1462,7 +1464,6 @@ transition: left 0.4s;
     font-size: 24px;
     letter-spacing:5px;
     margin-bottom: 20px;
-
 }
 
 
@@ -1505,6 +1506,7 @@ transition: left 0.4s;
 
     color:#eee;
     border: 1px solid #555;
+    border-radius: 12px;
 
     font-family: "Courier New", monospace;
     letter-spacing:2px;
@@ -1521,8 +1523,10 @@ transition: left 0.4s;
     border-color: #fff;
 
     letter-spacing: 4px;
+    background: #c93333;
+    color:rgb(243, 242, 242);
 
-    transform: scale(1.05);
+    transform: scale(1.08);
 
 }
 
@@ -2590,54 +2594,79 @@ transition: left 0.4s;
 
     0% {
         opacity:0;
-        transform: translate(120%, 120%) scale (1);
+        transform: translateX(120%) scale (1);
     }
 
     12% {
         opacity: 1;
-        transform: translate(0, 0) scale(1);
+        transform: translateX(0) scale(1);
 
     }
 
     20% {
-        transform: translate(0, 0) scale(1.06);
+        transform: translateX(0) scale(1.03);
     }
 
     28% {
 
-        transform: translate(0, 0) scale(1);
+        transform: translateX(0) scale(1);
     }
 
     36% {
-        transform: translate(0, 0) scale(1.06);
+        transform: translateX(0) scale(1.03);
 
     }
 
     44% {
-        tranform: translate(0, 0) scale(1);
+        transform: translateX(0) scale(1);
 
     }
 
     52% {
-        transform: translate(0, 0) scale(1.06);
+        transform: translateX(0) scale(1.03);
     }
 
     60% {
-        transform: translate(0, 0) scale(1);
+        transform: translateX(0) scale(1);
 
     }
 
     68% {
-        tranform: translate(0, 0) scale(1.06);
+        transform: translateX(0) scale(1.03);
     }
 
     76% {
-        transform: translate(0, 0) sclae(1);
+        transform: translateX(0) scale(1);
+    }
+
+    84% {
+        opacity: 1;
+        transform: translateX(0) scale(1.03);
+
+    }
+
+    90% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
     }
 
     100% {
         opacity: 0;
-        transform: translate(120%, 120%) scale(1);
+        transform: translateX(120%) scale(1);
     }
 
+}
+
+
+.image001-template {
+
+    max-width:100%;
+    max-height: 55vh;
+
+    width:auto;
+    height:auto;
+
+    object-fit: contain;
+
+    display: block;
 }
