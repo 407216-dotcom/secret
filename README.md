@@ -52,7 +52,7 @@ Throughout this whole project, the only time I used ai was for the UI design. I 
 
 ## Issues 
 
-I started this project more than a month ago, but after almost 16.5 hours of coding my lappy started having some issues and thus I had to be factory reset it, all my folders were gone and when I cloned my repo there were 2 folders instead of one, Thats is why there are 2 folders of name (secret).
+I started this project more than a month ago, but after almost 16.5 hours of coding my lappy started having some issues and thus I had to  factory reset it, all my folders were gone and when I cloned my repo there were 2 folders instead of one, Thats is why there are 2 folders of name (secret).
 
 
 ## Thank you 
