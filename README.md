@@ -42,6 +42,12 @@ SECRET/
     ├── unknown.png
     ├── secretpage.png
     ├── manyboxes.png
+    ├── casefile.png
+    ├── date.png
+    ├── file-status.png
+    ├── investigation-title.png
+    ├── last-seen.png
+    ├── node002-end.png
     └── sysbox.png
 ```
 
