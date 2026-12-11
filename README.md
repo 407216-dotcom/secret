@@ -47,7 +47,7 @@ SECRET/
 
 ## Ai Usage
 
-Throughout this whole project, the only time I used ai was for the UI design. I only took reference from ChatGPT and designed the whole UI design myself, I even recorded myself doing it by lapse. I also used Ai to get rid of bugs which were a little tough for me to sort out myself as I am a beginner. These were the only times I used Ai keeping in mind that this project should not be vibecoded.
+Throughout this whole project, the only time I used ai was for the UI design. I only took reference from ChatGPT and designed the whole UI design myself, I even recorded myself doing it by lapse. I also used Ai to get rid of bugs which were a little tough for me to sort out myself as I am a beginner and this being my first project ever. These were the only times I used Ai keeping in mind that this project should not be vibecoded.
 
 
 ## Issues 
