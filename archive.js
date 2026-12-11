@@ -383,6 +383,8 @@ lastSeenOption.addEventListener("click", () => {
 
         caseAccessText.textContent = "LAST SEEN: NODE 001";
 
+        optionBackButton.style.display = "block";
+
         setTimeout(() => {
 
             caseAccessText.textContent = "TIME:03:17";
@@ -421,6 +423,8 @@ dateOption.addEventListener("click", () => {
 
             caseAccessText.textContent = "RECORD CORRUPTED";
 
+            optionBackButton.style.display ="block";
+
         }, 2000);
 
     }, 500);
@@ -450,6 +454,8 @@ fileStatusOption.addEventListener("click", () => {
                 setTimeout(() => {
 
                     caseAccessText.textContent = "ONE RECORD WAS REMOVED";
+
+                    optionBackButton.style.display = "block";
 
                 }, 1800);
 
@@ -502,15 +508,18 @@ record002Option.addEventListener("click", () => {
 
 const optionBackButton = document.getElementById("optionBackButton");
 
+optionBackButton.style.display = "none";
+
 
 optionBackButton.addEventListener("click", () => {
+
+    optionBackButton.style.display = "none";
 
     caseAccessScreen.classList.remove("show");
 
     setTimeout(() => {
 
         caseOptions.classList.add("show");
-        optionBackButton.style.display = "block";
 
     }, 500);
 
@@ -518,22 +527,9 @@ optionBackButton.addEventListener("click", () => {
 
 
 const node002End = document.getElementById("node002End");
-const continueNode003 = document.getElementById("continueNode003");
 
 const node003Window = document.getElementById("node003Window");
 
-
-continueNode003.addEventListener("click", () => {
-
-    node002End.classList.remove("show");
-
-    setTimeout(() => {
-
-        node003Window.classList.add("show");
-
-    }, 700);
-
-});
 
 
 function finishNode002() {

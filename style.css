@@ -1120,65 +1120,6 @@ transition: left 0.4s;
 }
 
 
-#hiddenClue {
-    margin-top: 10px;
-    color: #222;
-
-    transition: color 0.5s;
-
-}
-
-
-.corrupted-image:hover + .image-metadata {
-    color: #777;
-
-}
-
-
-@keyframes imageGlitch {
-
-    0%,
-    90%,
-    100% {
-        transform: translate(0);
-
-    }
-
-    94% {
-        transform: translate(-3px, 2px);
-    }
-
-    96% {
-        transform: translate(2px, 1px);
-
-    }
-}
-
-
-@keyframes symbolGlitch {
-
-    0%,
-    100% {
-        opacity: 0.5;
-        transform: translate(0);
-
-    }
-
-
-    50% {
-        opacity: 0.8;
-        transform: translate(2px);
-
-    }
-
-
-    52% {
-        opacity: 0.3;
-        transform: translate(-3px);
-
-    }
-}
-
 
 
 #lockedWindow {
@@ -1259,7 +1200,7 @@ transition: left 0.4s;
 .locked-title {
     font-size: 34px;
     letter-spacing: 4px;
-    color: #c03f3f;
+    color: #d19595;
 
     font-weight: 900;
 
@@ -1268,9 +1209,9 @@ transition: left 0.4s;
 
 
 .locked-warning {
-    color:#444;
+    color:#fffefe;
 
-    font-size: 10px;
+    font-size: 17px;
     letter-spacing: 3px;
 
     margin-bottom:15px;
@@ -1286,7 +1227,7 @@ transition: left 0.4s;
 
     outline: none;
 
-    color: #aaa;
+    color: #c97272;
 
     font-family: "Courier New", monospace;
 
@@ -1310,16 +1251,16 @@ transition: left 0.4s;
 
     background:transparent;
 
-    border: 1px solid #333;
+    border: 1px solid #353434;
+    border-radius: 9px;
 
-    color:#666;
+    color:#c9c3c3;
 
     font-family: "Courier New", monospace;
-    font-size: 10px;
+    font-size: 13px;
     letter-spacing:3px;
 
     cursor: pointer;
-    transition: 0.2s;
 
 }
 
@@ -1502,10 +1443,10 @@ transition: left 0.4s;
     margin-top:35px;
     padding: 12px 25px;
 
-    background: transparent;
+    background: #c93333;
 
-    color:#eee;
-    border: 1px solid #555;
+    color:#ffffff;
+    border: 1px solid #662828;
     border-radius: 12px;
 
     font-family: "Courier New", monospace;
@@ -1513,20 +1454,18 @@ transition: left 0.4s;
 
     cursor: pointer;
 
-    transition: 0.3s;
-
 }
 
 
 
 #nodeButton:hover {
-    border-color: #fff;
+    border-color: #662828;
 
     letter-spacing: 4px;
     background: #c93333;
     color:rgb(243, 242, 242);
 
-    transform: scale(1.08);
+    transform: scale(0.90);
 
 }
 
@@ -1613,6 +1552,31 @@ transition: left 0.4s;
     color: #ddd;
 }
 
+.node002End-content {
+
+    display: flex;
+    flex-direction:column;
+
+    width: 100%;
+    align-items: center;
+}
+
+
+.node002End-template {
+
+    display: block;
+
+    width: 450px;
+    height: auto;
+
+    max-width:90vw;
+    max-height: 65vh;
+
+    object-fit: contain;
+
+    margin: 0 auto;
+}
+
 
 /*---node 002 file---*/
 
@@ -1649,6 +1613,11 @@ transition: left 0.4s;
 
 
     object-fit: contain;
+}
+
+
+#caseFileButton:hover {
+    transform: none;
 }
 
 
@@ -1775,11 +1744,10 @@ transition: left 0.4s;
 
     padding: 10px 18px;
 
-    background: transparent;
+    background: #847d5e;
 
-    border: 1px solid #333;
-
-    color: #777;
+    border: 2px #847d5e;
+    color: black;
 
     font-family: "Courier New", monospace;
 
@@ -1796,9 +1764,11 @@ transition: left 0.4s;
 
 
 #caseFileButton:hover {
-    color: #ddd;
+    color: black;
+    background: #847d5e;
 
-    border-color: #777;
+    border-color: #847d5e;
+    transform: none;
 }
 
 
@@ -2116,19 +2086,14 @@ transition: left 0.4s;
     background: #050505;
 
     display: flex;
-
     flex-direction: column;
-
     justify-content: center;
-
     align-items: center;
 
     gap: 18px;
-
     padding: 30px;
 
     opacity: 0;
-
     pointer-events: none;
 
     transition: opacity 0.5s ease;
@@ -2146,45 +2111,73 @@ transition: left 0.4s;
 }
 
 
-.case-options-title {
-    color: #555;
-
-    font-size: 11px;
-
-    letter-spacing: 4px;
-
-    margin-bottom: 20px;
-
-    text-align: center;
-}
-
-
 .case-option {
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
     background: transparent;
-
     border: none;
-
-    color: #888;
-
-    font-family: "Courier New", monospace;
-
-    font-size: 13px;
-
-    letter-spacing: 3px;
 
     cursor: pointer;
 
-    padding: 7px 20px;
+    padding: 0;
+    margin: 0;
 
-    transition: 0.3s;
+    width: 280px;
+    height: 180px;
+
+    transition: none;
+}
+
+.case-option img {
+
+    display: block;
+
+    width:100%;
+    height: 100%;
+
+    object-fit:contain;
+
 }
 
 
 .case-option:hover {
-    color: #ddd;
+    background: transparent;
 
-    letter-spacing: 5px;
+    transform: scale(0.97);
 }
+
+
+#caseOptions .case-options-title {
+    margin-bottom: 15px;
+
+}
+
+
+#caseOptions .case-option:nth-of-type(2),
+#caseOptions .case-option:nth-of-type(3),
+#caseOptions .case-option:nth-of-type(4),
+#caseOptions .case-option:nth-of-type(5) {
+
+    flex-shrink:0;
+}
+
+#caseOptions {
+    flex-wrap: nowrap;
+
+}
+
+.case-options-grid {
+
+    display: grid;
+    grid-template-columns: repeat(2, 190px);
+    gap:80px 280px;
+    justify-content: center;
+    align-items: center;
+}
+
 
 
 .case-back {
@@ -2225,6 +2218,7 @@ transition: left 0.4s;
 
     background: transparent;
     border:1px solid #333;
+    border-radius: 7px;
     color:#777;
 
     padding:10px 25px;
@@ -2274,20 +2268,6 @@ transition: left 0.4s;
 
 }
 
-
-.node002End-content {
-
-    width: min(600px, 80vw);
-    padding:45px;
-
-    border: 1px solid #292929;
-
-    background: #080808;
-
-    text-align:center;
-    font-family: "Courier New", monospace;
-
-}
 
 
 
@@ -2341,25 +2321,18 @@ transition: left 0.4s;
 
     background:#080808;
 
-    border: 1px solid #444;
-    color:#aaa;
+    border: 2px solid #943b3b;
+    color:#917777;
+
+    border-radius: 12px;
 
     font-family: "Courier New", monospace;
 
     letter-spacing: 2px;
     cursor: pointer;
-    transition: 0.25s; 
+    
 }
 
-
-#continueNode003:hover {
-
-    border-color:#888;
-    color: white;
-
-    background: #111;
-
-}
 
 
 #node003Window {
@@ -2678,6 +2651,15 @@ transition: left 0.4s;
     display: block;
 }
 
-#caseFileButton:hover {
-    transform: none;
+
+.investigation-title {
+    display: block;
+
+    width:min(500px, 80%);
+    height: auto;
+
+    object-fit: contain;
+
+    margin: 0 auto 25px;
+
 }
